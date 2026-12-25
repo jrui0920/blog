@@ -1,0 +1,19 @@
+blog:
+  label: 博客
+  permalink: /blog
+  description: 个人博客动态与折腾记录
+
+docusaurus:
+  label: Docusaurus
+  permalink: /docusaurus
+  description: Docusaurus 建站与配置
+
+cloudflare:
+  label: Cloudflare
+  permalink: /cloudflare
+  description: Cloudflare Workers、DNS 与边缘服务
+
+notes:
+  label: 笔记
+  permalink: /notes
+  description: 日常技术学习与笔记
